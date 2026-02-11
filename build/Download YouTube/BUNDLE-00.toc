@@ -1,0 +1,3 @@
+([('Download YouTube',
+   '/Users/jake/GUITest/dist/Download YouTube',
+   'EXECUTABLE')],)

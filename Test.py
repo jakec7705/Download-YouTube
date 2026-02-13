@@ -123,7 +123,7 @@ def download_video():
         command = [
             "yt-dlp",
             "-vU",
-            "-f", "bv*+ba/b",
+            "-f", "bv*[vcodec^=avc]+ba/b",
             "--merge-output-format", "mp4",
             "-o", output_template, # <--- THIS FIXES THE READ-ONLY ERROR
             url
